@@ -1,183 +1,168 @@
 ﻿<!doctype html>
 <html lang="uk">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ЛР1 — Варіант 2</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Лабораторна робота №1 (HTML)</title>
 </head>
 
 <body>
-  <!-- Таблична верстка без CSS: методичка сказала "можна", значить терпимо -->
-  <table border="1" width="100%" cellpadding="10" cellspacing="0">
-    <tr>
-      <td colspan="2" valign="top">
-        <h1>Лабораторна робота №1 (HTML)</h1>
-        <p>
-          Перехід на іншу сторінку цього ресурсу (відносне посилання):
-          <a href="page2.html">довідка та джерела</a>.
-        </p>
-      </td>
-    </tr>
+    <!-- Таблична верстка без CSS -->
+    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+        <tr>
+            <td colspan="2" valign="top">
+                <h1>Лабораторна робота №1 (HTML)</h1>
+                <p>
+                    Перехід на іншу сторінку цього ресурсу (відносне посилання):
+                    <a href="page2.html">довідка та джерела</a>.
+                </p>
+            </td>
+        </tr>
 
-    <tr>
-      <!-- Ліва колонка -->
-      <td width="35%" valign="top">
-        <h2>Список (дворівневий)</h2>
-        <p>Розподіл груп за спеціальностями / траєкторіями:</p>
+        <tr>
+            <!-- Ліва колонка -->
+            <td width="35%" valign="top">
+                <h2>Список (дворівневий)</h2>
+                <p>Розподіл груп за спеціальностями / траєкторіями:</p>
 
-        <ul>
-          <li>СП
-            <ul>
-              <li>СП-11</li>
-              <li>СП-12</li>
-            </ul>
-          </li>
-          <li>КСМ
-            <ul>
-              <li>КСМ-21</li>
-              <li>КСМ-22</li>
-            </ul>
-          </li>
-          <li>Траєкторії
-            <ul>
-              <li>Перша траєкторія</li>
-              <li>Друга траєкторія</li>
-            </ul>
-          </li>
-        </ul>
+                <ul>
+                    <li>
+                        СП
+                        <ul>
+                            <li>СП-11</li>
+                            <li>СП-12</li>
+                        </ul>
+                    </li>
+                    <li>
+                        КСМ
+                        <ul>
+                            <li>КСМ-21</li>
+                            <li>КСМ-22</li>
+                        </ul>
+                    </li>
+                    <li>
+                        Траєкторії
+                        <ul>
+                            <li>Перша траєкторія</li>
+                            <li>Друга траєкторія</li>
+                        </ul>
+                    </li>
+                </ul>
+            </td>
 
-        <h2>Зображення</h2>
-        <p>Схема реакції (вбудований SVG, щоб не тягати файли):</p>
+            <!-- Права колонка -->
+            <td width="65%" valign="top">
+                <h2>Оформлений текст (за варіантом)</h2>
 
-        <img
-          alt="Схема реакції ортофосфорної кислоти"
-          width="340"
-          height="120"
-          src='data:image/svg+xml;utf8,
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="120">
-  <rect x="1" y="1" width="338" height="118" fill="white" stroke="black"/>
-  <text x="14" y="42" font-size="18" font-family="Arial">P₂O₅ + 3H₂O → H₃PO₄</text>
-  <text x="14" y="72" font-size="12" font-family="Arial">ортофосфорна кислота</text>
-  <text x="14" y="95" font-size="11" font-family="Arial">HTML entity: &amp;rarr;</text>
-</svg>'
-        >
-      </td>
+                <p>
+                    Хімічна реакція <b>ортофосфорної</b> кислоти:
+                    <b>P<sub>2</sub>O<sub>5</sub></b> + <i>3H<sub>2</sub>O</i> &rarr;
+                    <b>H<sub>3</sub>PO<sub>4</sub></b>.
+                </p>
 
-      <!-- Права колонка -->
-      <td width="65%" valign="top">
-        <h2>Оформлений текст (за варіантом)</h2>
+                <p>
+                    Для прикладу надрядкового запису: 10<sup>3</sup> = 1000.
+                    Кутові дужки як спецсимволи: &lt;tag&gt;.
+                </p>
 
-        <p>
-          Хімічна реакція <b>ортофосфорної</b> кислоти:
-          <b>P<sub>2</sub>O<sub>5</sub></b> + <i>3H<sub>2</sub>O</i> &rarr;
-          <b>H<sub>3</sub>PO<sub>4</sub></b>.
-        </p>
+                <hr>
 
-        <p>
-          Тут є підрядкові індекси (<code>&lt;sub&gt;</code>), надрядкові степені (<code>&lt;sup&gt;</code>)
-          і спецсимволи через &amp;-сутності: &lt;tag&gt;, стрілка &rarr;.
-          Для прикладу: 10<sup>3</sup> = 1000.
-        </p>
+                <h2>Таблиця з даними прогнозу погоди</h2>
 
-        <hr>
+                <table border="1" cellpadding="6" cellspacing="0" width="100%">
+                    <tr>
+                        <th>День</th>
+                        <th>Стан</th>
+                        <th>Температура, &deg;C</th>
+                        <th>Вітер, м/с</th>
+                        <th>Опади</th>
+                    </tr>
+                    <tr>
+                        <td>Пн</td>
+                        <td>Хмарно</td>
+                        <td>+6 … +10</td>
+                        <td>3–5</td>
+                        <td>0%</td>
+                    </tr>
+                    <tr>
+                        <td>Вт</td>
+                        <td>Дощ</td>
+                        <td>+5 … +8</td>
+                        <td>4–7</td>
+                        <td>60%</td>
+                    </tr>
+                    <tr>
+                        <td>Ср</td>
+                        <td>Ясно</td>
+                        <td>+7 … +12</td>
+                        <td>2–4</td>
+                        <td>0%</td>
+                    </tr>
+                    <tr>
+                        <td>Чт</td>
+                        <td>Мінлива хмарність</td>
+                        <td>+8 … +11</td>
+                        <td>3–6</td>
+                        <td>10%</td>
+                    </tr>
+                </table>
 
-        <h2>Таблиця з даними прогнозу погоди</h2>
+                <hr>
 
-        <table border="1" cellpadding="6" cellspacing="0" width="100%">
-          <caption><b>Прогноз погоди (приклад)</b></caption>
-          <tr>
-            <th>День</th>
-            <th>Стан</th>
-            <th>Температура, &deg;C</th>
-            <th>Вітер, м/с</th>
-            <th>Опади</th>
-          </tr>
-          <tr>
-            <td>Пн</td>
-            <td>Хмарно</td>
-            <td>+6 … +10</td>
-            <td>3–5</td>
-            <td>0%</td>
-          </tr>
-          <tr>
-            <td>Вт</td>
-            <td>Дощ</td>
-            <td>+5 … +8</td>
-            <td>4–7</td>
-            <td>60%</td>
-          </tr>
-          <tr>
-            <td>Ср</td>
-            <td>Ясно</td>
-            <td>+7 … +12</td>
-            <td>2–4</td>
-            <td>0%</td>
-          </tr>
-          <tr>
-            <td>Чт</td>
-            <td>Мінлива хмарність</td>
-            <td>+8 … +11</td>
-            <td>3–6</td>
-            <td>10%</td>
-          </tr>
-        </table>
+                <h2>Форма з керуючими елементами (пошук)</h2>
 
-        <hr>
+                <form action="#" method="get">
+                    <p>
+                        <label>
+                            Пошуковий запит:
+                            <input type="text" name="q" size="30" maxlength="60">
+                        </label>
+                    </p>
 
-        <h2>Форма з керуючими елементами (пошук)</h2>
+                    <p>
+                        Де шукати:
+                        <label><input type="radio" name="scope" value="site" checked> по сайту</label>
+                        <label><input type="radio" name="scope" value="web"> у web</label>
+                    </p>
 
-        <form action="#" method="get">
-          <p>
-            <label>
-              Пошуковий запит:
-              <input type="text" name="q" size="30" maxlength="60" placeholder="Напр. H3PO4 або прогноз погоди">
-            </label>
-          </p>
+                    <p>
+                        <label>
+                            Розділ:
+                            <select name="section">
+                                <option value="chem">Хімія</option>
+                                <option value="weather">Погода</option>
+                                <option value="groups">Групи</option>
+                            </select>
+                        </label>
+                    </p>
 
-          <p>
-            Де шукати:
-            <label><input type="radio" name="scope" value="site" checked> по сайту</label>
-            <label><input type="radio" name="scope" value="web"> у web</label>
-          </p>
+                    <p>
+                        Додатково:
+                        <label><input type="checkbox" name="exact" value="1"> точний збіг</label>
+                        <label><input type="checkbox" name="safe" value="1"> безпечний пошук</label>
+                    </p>
 
-          <p>
-            <label>
-              Розділ:
-              <select name="section">
-                <option value="chem">Хімія</option>
-                <option value="weather">Погода</option>
-                <option value="groups">Групи</option>
-              </select>
-            </label>
-          </p>
+                    <p>
+                        <label>
+                            Коментар:
+                            <br>
+                            <textarea name="comment" rows="4" cols="45"></textarea>
+                        </label>
+                    </p>
 
-          <p>
-            Додатково:
-            <label><input type="checkbox" name="exact" value="1"> точний збіг</label>
-            <label><input type="checkbox" name="safe" value="1"> безпечний пошук</label>
-          </p>
+                    <p>
+                        <input type="submit" value="Шукати">
+                        <input type="reset" value="Очистити">
+                    </p>
+                </form>
+            </td>
+        </tr>
 
-          <p>
-            <label>
-              Коментар:
-              <br>
-              <textarea name="comment" rows="4" cols="45" placeholder="Що саме потрібно знайти?"></textarea>
-            </label>
-          </p>
-
-          <p>
-            <input type="submit" value="Шукати">
-            <input type="reset" value="Очистити">
-          </p>
-        </form>
-      </td>
-    </tr>
-
-    <tr>
-      <td colspan="2" valign="top">
-        <p>&copy; 2025. Навчальна сторінка. Так, без CSS. Так треба.</p>
-      </td>
-    </tr>
-  </table>
+        <tr>
+            <td colspan="2" valign="top">
+                <p>&copy; 2025. Навчальна сторінка.</p>
+            </td>
+        </tr>
+    </table>
 </body>
 </html>
